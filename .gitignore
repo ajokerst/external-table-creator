@@ -1,0 +1,16 @@
+# Logs, exports, local settings and secrets
+logs/
+*.log
+.env
+*.settings.json
+DatabaseContext/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Build output
+*.zip
