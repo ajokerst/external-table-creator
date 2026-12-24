@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added offline tests.
+
 ## 1.0.0 - 2026-12-23 - First public version
 
 ### Fixed

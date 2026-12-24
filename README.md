@@ -125,6 +125,12 @@ powershell -ExecutionPolicy Bypass -File .\ExternalTableCreator.ps1
 - **Sign-in finishes but the window cannot see it**: run `Enable-AzContextAutosave -Scope CurrentUser`, then start the tool again.
 - **Az modules not available**: run the install command in Windows PowerShell 5.1.
 
+## Tests
+
+- `pwsh -NoProfile -File ./tests/Test-ExternalTableCreator.ps1` runs offline tests with a made-up database.
+
+External tables of type `RDBMS` exist only in Azure SQL, so the tool has not been tested against a real database. Try it on a test database first.
+
 ## License
 
 MIT. See `LICENSE`.
