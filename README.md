@@ -4,6 +4,10 @@ A Windows GUI (PowerShell) that creates Azure SQL Database elastic query externa
 
 Microsoft lists elastic query as a preview feature. Check its current status before you depend on it.
 
+![A dry run for four sample tables, with the SQL in the log](docs/screenshots/window.png)
+
+*Sample data.*
+
 ## Requirements
 
 - Windows with Windows PowerShell 5.1.
